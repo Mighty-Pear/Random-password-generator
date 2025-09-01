@@ -1,0 +1,5 @@
+{
+  "name": "Generator Haseł",
+  "description": "Aplikacja do generowania losowych, bezpiecznych haseł. Użytkownik może określić liczbę haseł do wygenerowania i pobrać je jako plik CSV.",
+  "requestFramePermissions": []
+}
